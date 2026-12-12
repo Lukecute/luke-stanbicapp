@@ -1,4 +1,4 @@
-const BASE_URL = "https://luke-stanbic.vercel.app";
+const BASE_URL = "https://luke-stanbic-six.vercel.app";
 
 export const urls = {
   home: "/",
